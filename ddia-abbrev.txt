@@ -1,0 +1,3 @@
+ADR - architecture decision record
+OLTP - online transaction processing 
+OLAP - online analytical processing
